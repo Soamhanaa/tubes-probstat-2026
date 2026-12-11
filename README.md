@@ -42,12 +42,11 @@ tubes-probstat-2026/
     └── Scatter_Plot_Regresi.png
 ```
 
-## Akses Data dan Kode Program
+## Akses File Pengolahan Data dan Kode Program
 
 | Dokumen | Deskripsi | Tautan |
 |---|---|---|
-| Data Hasil Survei | Data sampel penelitian | [Google Spreadsheet](MASUKKAN_LINK_SPREADSHEET) |
-| Pengolahan Data | Rumus dan hasil perhitungan statistik | [Microsoft Excel](data/DataSet.xlsx) |
+| Pengolahan Data | Rumus dan hasil perhitungan statistik | [Microsoft Excel](data/) |
 | Kode Program | Kode Python untuk visualisasi data | [Jupyter Notebook](notebooks/Visualisasi_Tubes_Probstat.ipynb) |
 | Hasil Visualisasi | Grafik hasil analisis statistik | [Visualisasi](visualisasi/) |
 
@@ -69,7 +68,7 @@ Notebook Python dapat dijalankan menggunakan Google Colab atau Jupyter Notebook.
 
 ## Privasi Data
 
-Data yang dipublikasikan dalam repository ini hanya mencakup variabel yang diperlukan untuk analisis statistik. Identitas pribadi responden tidak disertakan untuk menjaga privasi.
+Untuk menjaga privasi responden, data hasil survei yang memuat identitas pribadi tidak dipublikasikan dalam repository ini. Data yang disertakan hanya mencakup variabel yang diperlukan dalam pengolahan dan analisis statistik.
 
 ## Anggota Kelompok
 
